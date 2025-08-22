@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oshikatu_goods</title>
+    <link rel="stylesheet" href="goods.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">推し活マネージャー</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../oshikatu_home/home.html">ホーム</a></li>
+                    <li><a href="goods.html" class="active">グッズ管理</a></li>
+                    <li><a href="../oshikatu_ticket/ticket.html">チケット管理</a></li>
+                    <li><a href="../oshikatu_apply_information/apply.html">申込管理</a></li>
+                    <li><a href="../oshikatu_community/community.html">コミュニティ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h2>グッズ管理</h2>
+                <p>あなたの推しグッズを一元管理。購入したグッズの情報を登録し、いつでも確認できます。</p>
+                <button class="btn btn-primary" id="addGoodsBtn">新しいグッズを追加</button>
+            </div>
+
+            <section class="goods-section">
+                <h3>購入したグッズ</h3>
+                <div class="goods-grid">
+                    
+                </div>
+            </section>
+
+           </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-about">
+                <h2 class="logo-footer">推し活マネージャー</h2>
+                <p>推し活のための総合管理アプリ。グッズやチケットの管理から、コミュニティでの交流まで、推し活をもっと楽しく、もっと効率的に。</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>機能</h4>
+                    <ul>
+                        <li><a href="#">グッズ管理</a></li>
+                        <li><a href="#">チケット管理</a></li>
+                        <li><a href="#">申込管理</a></li>
+                        <li><a href="#">コミュニティ</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="#">ヘルプ</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                        <li><a href="#">よくある質問</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 推し活マネージャー. 無断転載を禁じます。</p>
+            <ul>
+                <li><a href="#">プライバシーポリシー</a></li>
+                <li><a href="#">利用規約</a></li>
+            </ul>
+        </div>
+    </footer>
+<div id="addGoodsModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>新しいグッズを登録</h2>
+            <span class="close-button">&times;</span>
+        </div>
+        <div class="modal-body">
+            <form id="addGoodsForm">
+                <div class="form-group">
+                    <label for="goodsName">グッズ名</label>
+                    <input type="text" id="goodsName" required>
+                </div>
+                <div class="form-group">
+                    <label for="goodsPrice">値段 (円)</label>
+                    <input type="number" id="goodsPrice" required>
+                </div>
+                <div class="form-group">
+                    <label for="purchaseDate">購入日</label>
+                    <input type="date" id="purchaseDate" required>
+                </div>
+            </form>
+        </div>
+        <div class="modal-footer">
+            <button type="submit" form="addGoodsForm" class="btn btn-primary">登録する</button>
+        </div>
+    </div>
+</div>
+<script src="goods_apply.js"></script> 
+</body>
+</html>
